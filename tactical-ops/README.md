@@ -4,9 +4,9 @@ Original Fabric mod for Minecraft 1.20.1 with team rounds, an economy, projectil
 
 ## Install
 
-1. Install Minecraft 1.20.1 with Fabric Loader 0.15+.
+1. Install Minecraft 1.20.1 with Fabric Loader 0.15+ and Fabric API 0.92+ for 1.20.1.
 2. Download `dist/tactical-ops-1.0.0.jar` from this repository.
-3. Put the JAR into the `.minecraft/mods` folder of your launcher.
+3. Put both the Fabric API JAR and `tactical-ops-1.0.0.jar` into the `.minecraft/mods` folder of your launcher.
 4. Start the Fabric 1.20.1 profile. Both client and server need the mod if you play online.
 
 ## Play
